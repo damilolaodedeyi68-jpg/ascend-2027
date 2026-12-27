@@ -1,0 +1,7 @@
+ASCEND 2027 V4.1 — CARTOON ICON UPDATE
+
+Upload/replace index.html, manifest.webmanifest, sw.js and the entire icons folder at the ROOT of your existing GitHub repository. Commit to main. Keep the folder structure.
+
+After GitHub Pages publishes, open the website in Chrome and refresh. If the installed app still shows old files, close it, open the website in Chrome, clear only the site cache if necessary, then reopen/install again. Do not delete browser site data before exporting your app backup.
+
+Your data is stored locally in the browser. Export a backup before updating.
